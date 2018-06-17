@@ -1,4 +1,12 @@
-*Paso 1: Crear un layout para un Item*
+*Paso 1: Añadir las dependencias para RecyclerView en app/build.gradle*
+Se recomienda asignar la misma version de soporte de Android.
+<pre><code>dependencies {
+    implementation 'com.android.support:appcompat-v7:27.1.1'
+    implementation 'com.android.support:recyclerview-v7:27.1.1'
+}</code></pre>
+
+
+*Paso 2: Crear un layout para un Item*
 En este caso le asignaremos el nombre rv_item.xml
 
 <pre><code><?xml version="1.0" encoding="utf-8"?>
@@ -18,4 +26,5 @@ En este caso le asignaremos el nombre rv_item.xml
         android:textStyle="bold"/>
 
 </LinearLayout></code></pre>
+
 
