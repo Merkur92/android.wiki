@@ -76,7 +76,7 @@ Por lo tanto debería quedar de la siguiente manera.
 
 }</code></pre>
 
-Ahora debemos crear nuestro contrusctor en base a las propiedades (Lista, layout, método). Este último debemos crearlo, para este caso será un Listener para los click (OnItemClickListener).
+Ahora debemos crear nuestro contrusctor en base a las propiedades (Lista, layout, método). Este último debemos crearlo, para este caso será un Listener para los click (OnItemClickListener). Además terminaremos de completar los métodos de ViewHolder.
 
 <pre><code>public class MyAdapter extends RecyclerView.Adapter<MyAdapter.ViewHolder> {
 
