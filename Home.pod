@@ -1,6 +1,6 @@
 Welcome to the android wiki!
 
-`
+C<
 public class principal extends AppCompatActivity {
 
     @Override
@@ -9,4 +9,4 @@ public class principal extends AppCompatActivity {
         setContentView(R.layout.activity_principal);
     }
 }
-`
+>
