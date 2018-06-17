@@ -18,13 +18,61 @@ En este caso le asignaremos el nombre rv_item.xml
     android:background="#ABC">
     
     <TextView
+        android:id="@+id/txtName"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:gravity="center"
-        android:text="TEST"
         android:textSize="20dp"
         android:textStyle="bold"/>
 
 </LinearLayout></code></pre>
 
+*Paso 3: Crear nuestra clase MyAdapter*
+Debemos crear la clase del adaptador relacionando a nuestro ViewHolder que estará dentro de esta clase.
+
+<pre><code>public class MyAdapter extends RecyclerView.Adapter<MyAdapter.ViewHolder> {
+
+
+    public static class ViewHolder extends RecyclerView.ViewHolder {
+        public TextView name;
+
+        public ViewHolder(View itemView) {
+            super(itemView);
+            this.name = itemView.findViewById(R.id.txtName);
+        }
+    }
+
+}</code></pre>
+
+Luego encontraremos alarmado con un error nuestra clase, para esto debemos implementar los metodos que nos recomienda.
+Por lo tanto debería queda de la siugiente manera.
+
+<pre><code>public class MyAdapter extends RecyclerView.Adapter<MyAdapter.ViewHolder> {
+
+    @NonNull
+    @Override
+    public ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+        return null;
+    }
+
+    @Override
+    public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
+
+    }
+
+    @Override
+    public int getItemCount() {
+        return 0;
+    }
+
+    public static class ViewHolder extends RecyclerView.ViewHolder {
+        public TextView name;
+
+        public ViewHolder(View itemView) {
+            super(itemView);
+            this.name = itemView.findViewById(R.id.txtName);
+        }
+    }
+
+}</code></pre>
 
