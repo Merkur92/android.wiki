@@ -1,0 +1,23 @@
+*Paso 1: Crear un layout para un Item*
+En este caso le asignaremos el nombre rv_item.xml
+
+<pre><code>
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:orientation="vertical"
+    android:background="#ABC">
+    
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="TEST"
+        android:textSize="20dp"
+        android:textStyle="bold"/>
+
+</LinearLayout>
+</code></pre>
+
