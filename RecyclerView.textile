@@ -1,8 +1,7 @@
 *Paso 1: Crear un layout para un Item*
 En este caso le asignaremos el nombre rv_item.xml
 
-<pre><code>
-<?xml version="1.0" encoding="utf-8"?>
+<pre><code><?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
@@ -18,6 +17,5 @@ En este caso le asignaremos el nombre rv_item.xml
         android:textSize="20dp"
         android:textStyle="bold"/>
 
-</LinearLayout>
-</code></pre>
+</LinearLayout></code></pre>
 
